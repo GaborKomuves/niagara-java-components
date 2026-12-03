@@ -1,0 +1,20 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<bajaObjectGraph version="1.0">
+  <p m="b=baja" t="b:UnrestrictedFolder">
+    <p n="GaborTraining" t="b:UnrestrictedFolder">
+      <p n="TemperatureCalculator"
+         m="gt=gabortraining"
+         t="gt:TemperatureCalculator"/>
+      <p n="OpenWeather"
+         m="gt=gabortraining"
+         t="gt:OpenWeather"/>
+      <p n="EnergyOptimiser"
+         m="gt=gabortraining"
+         t="gt:EnergyOptimiser"/>
+      <p n="WindSensorAVW"
+         m="gt=gabortraining"
+         t="gt:WindSensorAVW"/>
+    </p>
+  </p>
+</bajaObjectGraph>

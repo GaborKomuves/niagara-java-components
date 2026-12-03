@@ -1,0 +1,10 @@
+<!-- Module Include File -->
+<!-- Types -->
+<types>
+  <!-- Type Example:<type name="MyClass" class="com.acme.BMyClass"/> -->
+  <!--com.sbe.gabortraining-->
+  <type class="com.sbe.gabortraining.BTemperatureCalculator" name="TemperatureCalculator"/>
+  <type class="com.sbe.gabortraining.BOpenWeather" name="OpenWeather"/>
+  <type class="com.sbe.gabortraining.BEnergyOptimiser" name="EnergyOptimiser"/>
+  <type class="com.sbe.gabortraining.BWindSensorAVW" name="WindSensorAVW"/>
+</types>

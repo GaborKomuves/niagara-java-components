@@ -1,0 +1,23 @@
+<permissions>
+    <niagara-permission-groups type="all">
+    </niagara-permission-groups>
+
+    <niagara-permission-groups type="workbench">
+    </niagara-permission-groups>
+
+    <niagara-permission-groups type="station">
+        <req-permission>
+            <name>NETWORK_COMMUNICATION</name>
+            <purposeKey>Read current weather from OpenWeather over HTTPS.</purposeKey>
+            <parameters>
+                <parameter name="hosts" value="api.openweathermap.org"/>
+                <parameter name="ports" value="443"/>
+                <parameter name="type" value="client"/>
+            </parameters>
+        </req-permission>
+        <req-permission>
+            <name>MANAGE_EXECUTION</name>
+            <purposeKey>Manage the background worker for OpenWeather requests.</purposeKey>
+        </req-permission>
+    </niagara-permission-groups>
+</permissions>

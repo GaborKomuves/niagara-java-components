@@ -1,0 +1,20 @@
+/* Module Build File */
+
+description     = "Niagara N4 module development training"
+ext {
+}
+niagaraModule {
+  moduleName = "gabortraining"
+  preferredSymbol = "gr"
+  runtimeProfile = "rt"
+}
+
+dependencies {
+  compile "Tridium:nre:4.11"
+  compile "Tridium:baja:4.11"
+}
+
+moduleTestJar {
+  from('srcTest') {
+  }
+}
